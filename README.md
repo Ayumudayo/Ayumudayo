@@ -1,28 +1,25 @@
-# 🚀 Hello, There?
-Aspiring Game Server Developer.
+# Hi there
 
-Dedicated to mastering scalable backend architectures and real-time game server technologies.
+Backend & Game Server Developer exploring AI-assisted tooling and verification workflows.
+
+- **Portfolio:** https://lee-heewon-portfolio.vercel.app/
+- **Featured Game Tool:** [Mirage-Prism](https://github.com/bloooowfish/Mirage-Prism)
 
 ---
 
-### 🛠 Technical Expertise
+### Technical Focus
 
 | Category | Tech Stack |
 | :--- | :--- |
-| **Languages** | [![My Skills](https://skillicons.dev/icons?i=cpp,cs,js,py)](https://skillicons.dev) |
-| **Backend** | [![My Skills](https://skillicons.dev/icons?i=dotnet,nodejs,redis)](https://skillicons.dev) |
-| **Data** | [![My Skills](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev) |
-| **Tools** | [![My Skills](https://skillicons.dev/icons?i=aws,docker)](https://skillicons.dev) |
+| **Languages** | [![My Skills](https://skillicons.dev/icons?i=cpp,cs,js,py,rust)](https://skillicons.dev) |
+| **Backend & Data** | [![My Skills](https://skillicons.dev/icons?i=nodejs,redis,mysql,postgres,mongodb)](https://skillicons.dev) |
+| **Tools** | [![My Skills](https://skillicons.dev/icons?i=docker,githubactions)](https://skillicons.dev) |
 
 ---
 
-### 📊 Stats
-TODO
-
----
-
-### 📂 My Projects
-* [MSA Server written in C++ and Boost.asio](https://github.com/Ayumudayo/Dynaxis)
-* [Personal-Perpose Discord bot written in Rust](https://github.com/Ayumudayo/Dynamo)
-* [Discord Embed Bot written in Rust](https://github.com/Ayumudayo/LinkEmbed)
-* [Monolithic Game Server written in Node.js](https://github.com/Skill-Gacha/Skill-Gacha-Server)
+### Featured Projects
+* **[Skill-Gacha-Server](https://github.com/Skill-Gacha/Skill-Gacha-Server)**: Team Lead & Server Developer (Node.js / Protobuf / Redis / MySQL MORPG Game Server)
+* **[Mirage-Prism](https://github.com/bloooowfish/Mirage-Prism)**: Offline FFXIV Housing Simulator & Editor (Rust / Direct3D 11, AI-assisted with automated verification gates)
+* **[Dynamo](https://github.com/Ayumudayo/Dynamo)**: Personal-Purpose Discord Bot & Dashboard (Rust)
+* **[LinkEmbed](https://github.com/Ayumudayo/LinkEmbed)**: Discord Embed Bot (Rust)
+* **[Dynaxis](https://github.com/Ayumudayo/Dynaxis)**: C++20 / Boost.Asio Backend Learning Archive
